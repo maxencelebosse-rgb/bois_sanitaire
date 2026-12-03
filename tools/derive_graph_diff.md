@@ -1,0 +1,420 @@
+# Écarts de dérivation graph.json
+
+Le script n’a écrit aucune donnée. Les écarts ci-dessous doivent être résolus avant remplacement de `data/graph.json`.
+
+- Écarts champ par champ : 414
+
+- `$.links` — length: dérivé=`236`; actuel=`48`
+- `$.links[0][0]` — value: dérivé=`"pba"`; actuel=`"endrine"`
+- `$.links[0][1]` — value: dérivé=`"pyrethrinoides"`; actuel=`"organochlores"`
+- `$.links[1][0]` — value: dérivé=`"acide-arsenique"`; actuel=`"azaconazole"`
+- `$.links[1][1]` — value: dérivé=`"arsenic"`; actuel=`"azoles"`
+- `$.links[2][0]` — value: dérivé=`"acide-borique"`; actuel=`"chlordane"`
+- `$.links[2][1]` — value: dérivé=`"borates"`; actuel=`"cyclodienes"`
+- `$.links[3][0]` — value: dérivé=`"adjuvants"`; actuel=`"aldrine"`
+- `$.links[3][1]` — value: dérivé=`"colles"`; actuel=`"cyclodienes"`
+- `$.links[4][0]` — value: dérivé=`"adjuvants"`; actuel=`"azoles"`
+- `$.links[4][1]` — value: dérivé=`"peintures"`; actuel=`"cyproconazole"`
+- `$.links[5][0]` — value: dérivé=`"adjuvants"`; actuel=`"chlorothalonil"`
+- `$.links[5][1]` — value: dérivé=`"huiles-cires"`; actuel=`"organochlores"`
+- `$.links[6][0]` — value: dérivé=`"adjuvants"`; actuel=`"ccb"`
+- `$.links[6][1]` — value: dérivé=`"ignifugeants"`; actuel=`"chrome"`
+- `$.links[7][0]` — value: dérivé=`"adjuvants"`; actuel=`"colles"`
+- `$.links[7][1]` — value: dérivé=`"hydrophobants"`; actuel=`"uf"`
+- `$.links[8][1]` — value: dérivé=`"auxiliaires"`; actuel=`"peintures"`
+- `$.links[9][0]` — value: dérivé=`"aldrine"`; actuel=`"chlordane"`
+- `$.links[10][0]` — value: dérivé=`"aldrine"`; actuel=`"adjuvants"`
+- `$.links[10][1]` — value: dérivé=`"cyclodienes"`; actuel=`"hydrophobants"`
+- `$.links[11][0]` — value: dérivé=`"anthracene"`; actuel=`"ddt"`
+- `$.links[11][1]` — value: dérivé=`"hap"`; actuel=`"organochlores"`
+- `$.links[12][0]` — value: dérivé=`"arsenic"`; actuel=`"lindane"`
+- `$.links[12][1]` — value: dérivé=`"cca"`; actuel=`"organochlores"`
+- `$.links[13][0]` — value: dérivé=`"arsenic"`; actuel=`"aldrine"`
+- `$.links[13][1]` — value: dérivé=`"acide-arsenique"`; actuel=`"organochlores"`
+- `$.links[14][0]` — value: dérivé=`"arylpyrroles"`; actuel=`"borates"`
+- `$.links[14][1]` — value: dérivé=`"chlorfenapyr"`; actuel=`"ccb"`
+- `$.links[15][0]` — value: dérivé=`"colles"`; actuel=`"formaldehyde"`
+- `$.links[15][1]` — value: dérivé=`"uf"`; actuel=`"stratifies"`
+- `$.links[16][0]` — value: dérivé=`"colles"`; actuel=`"cyclodienes"`
+- `$.links[16][1]` — value: dérivé=`"mf"`; actuel=`"dieldrine"`
+- `$.links[17][0]` — value: dérivé=`"colles"`; actuel=`"heptachlore"`
+- `$.links[17][1]` — value: dérivé=`"muf"`; actuel=`"organochlores"`
+- `$.links[18][0]` — value: dérivé=`"colles"`; actuel=`"organostanniques"`
+- `$.links[18][1]` — value: dérivé=`"pf"`; actuel=`"tbtn"`
+- `$.links[19][0]` — value: dérivé=`"colles"`; actuel=`"adjuvants"`
+- `$.links[19][1]` — value: dérivé=`"prf"`; actuel=`"auxiliaires"`
+- `$.links[20][0]` — value: dérivé=`"colles"`; actuel=`"cyclodienes"`
+- `$.links[20][1]` — value: dérivé=`"pmdi"`; actuel=`"organochlores"`
+- `$.links[21][0]` — value: dérivé=`"colles"`; actuel=`"cca"`
+- `$.links[21][1]` — value: dérivé=`"pu"`; actuel=`"chrome"`
+- `$.links[22][0]` — value: dérivé=`"colles"`; actuel=`"carbonate-cuivre"`
+- `$.links[22][1]` — value: dérivé=`"pvac"`; actuel=`"cuivre"`
+- `$.links[23][0]` — value: dérivé=`"colles"`; actuel=`"ccb"`
+- `$.links[23][1]` — value: dérivé=`"adjuvants"`; actuel=`"cuivre"`
+- `$.links[24][0]` — value: dérivé=`"auxiliaires"`; actuel=`"colles"`
+- `$.links[24][1]` — value: dérivé=`"isothiazolinones"`; actuel=`"mf"`
+- `$.links[25][0]` — value: dérivé=`"auxiliaires"`; actuel=`"endosulfan"`
+- `$.links[25][1]` — value: dérivé=`"mit"`; actuel=`"organochlores"`
+- `$.links[26][0]` — value: dérivé=`"auxiliaires"`; actuel=`"azoles"`
+- `$.links[26][1]` — value: dérivé=`"bit"`; actuel=`"propiconazole"`
+- `$.links[27][0]` — value: dérivé=`"auxiliaires"`; actuel=`"creosotes"`
+- `$.links[27][1]` — value: dérivé=`"tensioactifs"`; actuel=`"hap"`
+- `$.links[28][0]` — value: dérivé=`"auxiliaires"`; actuel=`"cyclodienes"`
+- `$.links[28][1]` — value: dérivé=`"adjuvants"`; actuel=`"endrine"`
+- `$.links[29][0]` — value: dérivé=`"azaconazole"`; actuel=`"lindane"`
+- `$.links[29][1]` — value: dérivé=`"azoles"`; actuel=`"pcp"`
+- `$.links[30][0]` — value: dérivé=`"azoles"`; actuel=`"cov"`
+- `$.links[30][1]` — value: dérivé=`"propiconazole"`; actuel=`"peintures"`
+- `$.links[31][0]` — value: dérivé=`"azoles"`; actuel=`"cov"`
+- `$.links[31][1]` — value: dérivé=`"tebuconazole"`; actuel=`"solvants"`
+- `$.links[32][0]` — value: dérivé=`"azoles"`; actuel=`"formaldehyde"`
+- `$.links[32][1]` — value: dérivé=`"cyproconazole"`; actuel=`"mf"`
+- `$.links[33][0]` — value: dérivé=`"azoles"`; actuel=`"arsenic"`
+- `$.links[33][1]` — value: dérivé=`"azaconazole"`; actuel=`"cca"`
+- `$.links[34][0]` — value: dérivé=`"bit"`; actuel=`"adjuvants"`
+- `$.links[34][1]` — value: dérivé=`"auxiliaires"`; actuel=`"colles"`
+- `$.links[35][0]` — value: dérivé=`"bit"`; actuel=`"cypermethrine"`
+- `$.links[35][1]` — value: dérivé=`"isothiazolinones"`; actuel=`"pyrethrinoides"`
+- `$.links[36][0]` — value: dérivé=`"benzoapyrene"`; actuel=`"acb"`
+- `$.links[36][1]` — value: dérivé=`"hap"`; actuel=`"cuivre"`
+- `$.links[37][0]` — value: dérivé=`"borates"`; actuel=`"formaldehyde"`
+- `$.links[37][1]` — value: dérivé=`"acide-borique"`; actuel=`"uf"`
+- `$.links[38][0]` — value: dérivé=`"borates"`; actuel=`"etain"`
+- `$.links[38][1]` — value: dérivé=`"tetraborate"`; actuel=`"organostanniques"`
+- `$.links[39][0]` — value: dérivé=`"borates"`; actuel=`"cca"`
+- `$.links[39][1]` — value: dérivé=`"tetraborate-penta"`; actuel=`"cuivre"`
+- `$.links[40][0]` — value: dérivé=`"borates"`; actuel=`"organochlores"`
+- `$.links[40][1]` — value: dérivé=`"octaborate"`; actuel=`"pcp"`
+- `$.links[41][0]` — value: dérivé=`"borates"`; actuel=`"permethrine"`
+- `$.links[41][1]` — value: dérivé=`"oxyde-bore"`; actuel=`"pyrethrinoides"`
+- `$.links[42][0]` — value: dérivé=`"borates"`; actuel=`"dieldrine"`
+- `$.links[42][1]` — value: dérivé=`"acb"`; actuel=`"organochlores"`
+- `$.links[43][0]` — value: dérivé=`"borates"`; actuel=`"azoles"`
+- `$.links[43][1]` — value: dérivé=`"ccb"`; actuel=`"tebuconazole"`
+- `$.links[44][0]` — value: dérivé=`"borates"`; actuel=`"adjuvants"`
+- `$.links[44][1]` — value: dérivé=`"bore"`; actuel=`"huiles-cires"`
+- `$.links[45][0]` — value: dérivé=`"bore"`; actuel=`"acb"`
+- `$.links[46][0]` — value: dérivé=`"bore"`; actuel=`"adjuvants"`
+- `$.links[46][1]` — value: dérivé=`"oxyde-bore"`; actuel=`"ignifugeants"`
+- `$.links[47][0]` — value: dérivé=`"carbonate-cuivre"`; actuel=`"cyclodienes"`
+- `$.links[47][1]` — value: dérivé=`"cuivre"`; actuel=`"heptachlore"`
+- `$.nodes` — length: dérivé=`112`; actuel=`52`
+- `$.nodes[0].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[0].last` — value: dérivé=`2027.0`; actuel=`2029.8`
+- `$.nodes[0].milestones[0].tip` — value: dérivé=`"07.08.1997 : arrêté relatif aux limitations de mise sur le marché et d’emploi de certains produits (seuils benzo[a]pyrène < 0,005 % et phénols extractibles < 3 %, repris par REACH annexe XVII, entrée 31). Abrogé par l’arrêté du 18.12.2018, art. 5 (JORF du 11.01.2019), sans régime résiduel dans cet article ; entrée en vigueur de l’arrêté de 2018 le 23.04.2019 (art. 6)."`; actuel=`"07.08.1997 : arrêté relatif aux limitations de mise sur le marché et d’emploi de certains produits (seuils benzo[a]pyrène < 0,005 % et phénols extractibles < 3 %, repris par REACH annexe XVII, entrée 31). Abrogé par l’arrêté du 18.12.2018, art. 5 (JORF du 11.01.2019), sans régime résiduel dans cet a"`
+- `$.nodes[0].milestones[2].tip` — value: dérivé=`"23.04.2022 : plafond du délai supplémentaire pour les poteaux (arrêté du 18.12.2018, art. 3, II)"`; actuel=`"23.04.2019 : arrêté du 18.12.2018, art. 2 : interdiction de mise sur le marché et d’installation de bois traité, y compris d’occasion, quelle que soit la date du traitement ; art. 3 : dérogations pour les traverses de chemin de fer (usage et réemploi pour le même usage) et, jusqu’au 23.10.2019, pour"`
+- `$.nodes[0].milestones[2].y` — value: dérivé=`2022.3`; actuel=`2019.3`
+- `$.nodes[0].milestones[3].tip` — value: dérivé=`"28.12.2026 : fin de la dérogation de traitement des traverses ; mise sur le marché des traverses traitées interdite à compter du 22.01.2027"`; actuel=`"23.04.2022 : plafond du délai supplémentaire pour les poteaux (arrêté du 18.12.2018, art. 3, II)"`
+- `$.nodes[0].milestones[3].y` — value: dérivé=`2027.0`; actuel=`2022.3`
+- `$.nodes[0].milestones[4].tip` — value: dérivé=`"31.10.2029 : échéance d’approbation TP8 de la créosote (règlement d’exécution (UE) 2022/1950)"`; actuel=`"28.12.2026 : fin de la dérogation de traitement des traverses ; mise sur le marché des traverses traitées interdite à compter du 22.01.2027"`
+- `$.nodes[0].milestones[4].y` — value: dérivé=`2029.8`; actuel=`2027.0`
+- `$.nodes[0].milestones[5].tip` — value: dérivé=`"23.04.2019 : arrêté du 18.12.2018, art. 2 : interdiction de mise sur le marché et d’installation de bois traité, y compris d’occasion, quelle que soit la date du traitement ; art. 3 : dérogations pour les traverses de chemin de fer (usage et réemploi pour le même usage) et, jusqu’au 23.10.2019, pour les poteaux électriques ou de télécommunications ; art. 4 : déchet dangereux, valorisation matière interdite."`; actuel=`"31.10.2029 : échéance d’approbation TP8 de la créosote (règlement d’exécution (UE) 2022/1950)"`
+- `$.nodes[0].milestones[5].y` — value: dérivé=`2019.3`; actuel=`2029.8`
+- `$.nodes[0].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[0].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[0].periods[0].tip` — value: dérivé=`"1865 : attestation française (Compagnie de l’Est) → 28.12.2026 : fin de la dérogation de traitement des traverses ferroviaires (la plage ne vaut que pour cet usage ; autres usages : jalons) Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"1865 : attestation française (Compagnie de l’Est) → 28.12.2026 : fin de la dérogation de traitement des traverses ferroviaires (la plage ne vaut que pour cet usage ; autres usages : jalons) Plage indicative : bornes de nature différente ou continuité non démon"`
+- `$.nodes[0].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Traverses ferroviaires"}]`
+- `$.nodes[0].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[1].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[1].label` — value: dérivé=`"Borates (acide borique, etc.)"`; actuel=`"Borates"`
+- `$.nodes[1].last` — value: dérivé=`1940.8`; actuel=`2029.2`
+- `$.nodes[1].milestones[1].tip` — value: dérivé=`"31.08.2021 : fin de la période initiale d’approbation TP8 (DOT, acide borique, tétraborate pentahydraté) ; la fiche Ineris indique tétraborates, DOT et oxyde de bore « plus autorisés » depuis cette date, mais se contredit pour le pentahydraté ; statut à établir acte par acte (reports 2026/1111 et 2026/1128 pour le tétraborate de disodium et l’acide borique)"`; actuel=`"31.08.2021 : fin de la période initiale d’approbation TP8 (DOT, acide borique, tétraborate pentahydraté) ; la fiche Ineris indique tétraborates, DOT et oxyde de bore « plus autorisés » depuis cette date, mais se contredit pour le pentahydraté ; statut à établir acte par acte (reports 2026/1111 et 20"`
+- `$.nodes[1].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[1].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Charpentes sous abri, solives, ossatures"}]`
+- `$.nodes[1].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[2].label` — value: dérivé=`"Composés cuivre–chrome–arsenic (CCA)"`; actuel=`"Cuivre–chrome–arsenic (CCA)"`
+- `$.nodes[2].last` — value: dérivé=`2006.7`; actuel=`2007.7`
+- `$.nodes[2].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[2].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les années 1940 ; « en 1941, 90 % de toute l’imprégnation du bois en Suède » l’utilisait (Boliden 100 ans, partie 2) ; premier repère français : 1958 (Volgelsheim, BASIAS) Plage indicative : bornes de nature différente ou continuité non démontrée. 1958 est un repère français, pas une fin d’usage en Suède."`; actuel=`"Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les années 1940 ; « en 1941, 90 % de toute l’imprégnation du bois en Suède » l’utilisait (Bo"`
+- `$.nodes[2].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[2].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Poteaux, glissières, pontons, terrasses et jeux"}]`
+- `$.nodes[2].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[3].milestones[1].tip` — value: dérivé=`"27.07.1994 : décret n° 94-647 relatif à la limitation de la mise sur le marché et de l’emploi du pentachlorophénol, du cadmium et de leurs composés ; art. 3 (version du 28.07.1994) : mise sur le marché autorisée pour les installations déclarées ou autorisées (loi du 19.07.1976), pour la préservation des bois, l’imprégnation des fibres et textiles lourds et comme agent de synthèse (Légifrance, relu) ; seuil de 0,1 % selon l’INRS (fiche n° 11, source secondaire)."`; actuel=`"27.07.1994 : décret n° 94-647 relatif à la limitation de la mise sur le marché et de l’emploi du pentachlorophénol, du cadmium et de leurs composés ; art. 3 (version du 28.07.1994) : mise sur le marché autorisée pour les installations déclarées ou autorisées (loi du 19.07.1976), pour la préservation"`
+- `$.nodes[3].milestones[2].tip` — value: dérivé=`"31.12.2008 : limite de la dérogation ouverte à la France, l’Irlande, le Portugal, l’Espagne et le Royaume-Uni (directive 1999/51/CE, annexe, point 2, relue : installations industrielles ; bois traités non utilisables à l’intérieur d’immeubles) ; l’INRS (fiche n° 11, 2013) indique que les dérogations françaises expiraient à cette date ; le règlement (CE) 552/2009 du 22.06.2009 interdit ensuite le PCP à 0,1 % ou plus (INRS) ; acte français de fin non relu."`; actuel=`"31.12.2008 : limite de la dérogation ouverte à la France, l’Irlande, le Portugal, l’Espagne et le Royaume-Uni (directive 1999/51/CE, annexe, point 2, relue : installations industrielles ; bois traités non utilisables à l’intérieur d’immeubles) ; l’INRS (fiche n° 11, 2013) indique que les dérogations"`
+- `$.nodes[3].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[3].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[3].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://polludoc.ch/fr/node/348/version/765","text":"Charpentes, poutres, menuiseries"}]`
+- `$.nodes[3].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[4].milestones[0].tip` — value: dérivé=`"01.09.2006 : lindane interdit en France pour les usages biocides, dont le traitement du bois (Anses, rapport d’expertise saisine 2023-AUTO-0022, source secondaire) ; l’Anses renvoie à « ledit règlement » sans l’identifier dans l’extrait lu ; le règlement (CE) 2032/2003, art. 4 § 2, fixe cette date de retrait des autorisations de produits biocides (décision 2007/70/CE, considérant 2, lue), rapprochement à confirmer."`; actuel=`"04.10.1992 : décret n° 92-1074 (du 02.10.1992, JO du 04.10.1992), art. 7 : interdiction de l’hexachlorocyclohexane contenant moins de 99 % d’isomère gamma (HCH technique) ; le lindane (≥ 99 % gamma) n’est pas visé par cet article"`
+- `$.nodes[4].milestones[0].y` — value: dérivé=`2006.7`; actuel=`1992.8`
+- `$.nodes[4].milestones[1].tip` — value: dérivé=`"01.07.1998 : lindane interdit en France pour les usages phytopharmaceutiques agricoles (hors traitement du bois, interdit le 01.09.2006) — Anses 2025 ; avis du 28.01.1997 : retrait des autorisations à compter du 31.03.1998 et interdiction d’utilisation à compter du 01.07.1998 (INRS, fiche toxicologique n° 81)."`; actuel=`"01.07.1998 : lindane interdit en France pour les usages phytopharmaceutiques agricoles (hors traitement du bois, interdit le 01.09.2006) — Anses 2025 ; avis du 28.01.1997 : retrait des autorisations à compter du 31.03.1998 et interdiction d’utilisation à compter du 01.07.1998 (INRS, fiche toxicologi"`
+- `$.nodes[4].milestones[2].tip` — value: dérivé=`"04.10.1992 : décret n° 92-1074 (du 02.10.1992, JO du 04.10.1992), art. 7 : interdiction de l’hexachlorocyclohexane contenant moins de 99 % d’isomère gamma (HCH technique) ; le lindane (≥ 99 % gamma) n’est pas visé par cet article"`; actuel=`"01.09.2006 : lindane interdit en France pour les usages biocides, dont le traitement du bois (Anses, rapport d’expertise saisine 2023-AUTO-0022, source secondaire) ; l’Anses renvoie à « ledit règlement » sans l’identifier dans l’extrait lu ; le règlement (CE) 2032/2003, art. 4 § 2, fixe cette date d"`
+- `$.nodes[4].milestones[2].y` — value: dérivé=`1992.8`; actuel=`2006.7`
+- `$.nodes[4].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[4].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[4].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://polludoc.ch/fr/node/348/version/765","text":"Charpentes, solivages, parquets, meubles"}]`
+- `$.nodes[4].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[5].last` — value: dérivé=`1990.0`; actuel=`2004.4`
+- `$.nodes[5].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[5].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Hylotox 59 (DDT 3,5 % + lindane 0,5 %) : marque déposée en 1957 par le VEB Fettchemie Karl-Marx-Stadt (Wikipédia de) ; principal produit de protection du bois en intérieur en ex-RDA « jusqu’en 1989 » (Stiftung Warentest) ; RFA : DDT interdit depuis 1972 ; aucun usage français attesté Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Gris : usage hors France. Hylotox 59 (DDT 3,5 % + lindane 0,5 %) : marque déposée en 1957 par le VEB Fettchemie Karl-Marx-Stadt (Wikipédia de) ; principal produit de protection du bois en intérieur en ex-RDA « jusqu’en 1989 » (Stiftung Warentest) ; RFA : DDT i"`
+- `$.nodes[5].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://polludoc.ch/fr/node/348/version/765","text":"Charpentes et boiseries intérieures"}]`
+- `$.nodes[5].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[6].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[6].modes` — length: dérivé=`0`; actuel=`3`
+- `$.nodes[6].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[6].periods[0].tip` — value: dérivé=`"17.12.2004 : première attestation française (présence de l’IPBC dans la liste de l’annexe II de l’arrêté, industrie française de préservation du bois) → plage ouverte, arrêtée au 22.11.2026 (audit) ; approbation TP8 reportée au 31.12.2027 ; pas de début de substance sourcé, donc pas de dégradé Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"17.12.2004 : première attestation française (présence de l’IPBC dans la liste de l’annexe II de l’arrêté, industrie française de préservation du bois) → plage ouverte, arrêtée au 22.11.2026 (audit) ; approbation TP8 reportée au 31.12.2027 ; pas de début de sub"`
+- `$.nodes[6].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Menuiseries extérieures, bardages, volets"}]`
+- `$.nodes[6].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[7].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[7].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[7].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[7].periods[3].tip` — value: dérivé=`"14.09.2017 : procès-verbal du comité d’experts de l’Anses : examen des demandes de premières AMM (règlement 528/2012) de TX201 Traitement Meubles Parquets (0,7 % de perméthrine), TX201 spray (0,56 %) et V33 Traitement Poutres et Charpentes (0,6 %, base eau) : classe 1 préventif et curatif du bois en service ; numéros et dates d’AMM non lus"`; actuel=`"14.09.2017 : procès-verbal du comité d’experts de l’Anses : examen des demandes de premières AMM (règlement 528/2012) de TX201 Traitement Meubles Parquets (0,7 % de perméthrine), TX201 spray (0,56 %) et V33 Traitement Poutres et Charpentes (0,6 %, base eau) : "`
+- `$.nodes[7].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Charpentes, poutres, solives, parquets, meubles"}]`
+- `$.nodes[7].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[8].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[8].milestones[0].tip` — value: dérivé=`""`; actuel=`"02.10.2013 : règlement d’exécution (UE) n° 945/2013 : approbation de la cyperméthrine en TP8, usages industriels et professionnels"`
+- `$.nodes[8].milestones[0].y` — value: dérivé=`2027.0`; actuel=`2013.8`
+- `$.nodes[8].milestones[1].tip` — value: dérivé=`"31.05.2025 : fin de l’approbation TP8 (01.06.2015–31.05.2025) ; report au 30.11.2027 par la décision 2025/362, puis retrait de la demande de renouvellement le 21.05.2025 ; décision 2026/1113 du 22.05.2026 abrogeant la décision 2025/362 ; décision 2026/1112 : refus de renouvellement"`; actuel=`"01.06.2015 : date d’approbation de la cyperméthrine en TP8 (liste ECHA reprise par la note FCBA d’octobre 2020 ; fin d’approbation initiale 31.05.2025)"`
+- `$.nodes[8].milestones[1].y` — value: dérivé=`2025.4`; actuel=`2015.4`
+- `$.nodes[8].milestones[2].tip` — value: dérivé=`"01.06.2015 : date d’approbation de la cyperméthrine en TP8 (liste ECHA reprise par la note FCBA d’octobre 2020 ; fin d’approbation initiale 31.05.2025)"`; actuel=`"31.05.2025 : fin de l’approbation TP8 (01.06.2015–31.05.2025) ; report au 30.11.2027 par la décision 2025/362, puis retrait de la demande de renouvellement le 21.05.2025 ; décision 2026/1113 du 22.05.2026 abrogeant la décision 2025/362 ; décision 2026/1112 : refus de renouvellement"`
+- `$.nodes[8].milestones[2].y` — value: dérivé=`2015.4`; actuel=`2025.4`
+- `$.nodes[8].milestones[3].tip` — value: dérivé=`"02.10.2013 : règlement d’exécution (UE) n° 945/2013 : approbation de la cyperméthrine en TP8, usages industriels et professionnels"`; actuel=`""`
+- `$.nodes[8].milestones[3].y` — value: dérivé=`2013.8`; actuel=`2027.0`
+- `$.nodes[8].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[8].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[8].periods[1].tip` — value: dérivé=`"17.12.2004 : première attestation française (présence de la cyperméthrine dans la liste de l’annexe II de l’arrêté) → 22.12.2026 : fin de mise sur le marché des articles traités (art. 2 de la décision 2026/1112) ; AMM ELOS et XILIX GEL BS retirées le 15.06.2026, stocks utilisables jusqu’au 20.06.2027"`; actuel=`"17.12.2004 : première attestation française (présence de la cyperméthrine dans la liste de l’annexe II de l’arrêté) → 22.12.2026 : fin de mise sur le marché des articles traités (art. 2 de la décision 2026/1112) ; AMM ELOS et XILIX GEL BS retirées le 15.06.202"`
+- `$.nodes[8].periods[2].tip` — value: dérivé=`"14.09.2017 : procès-verbal du comité d’experts de l’Anses : examen des demandes de premières AMM de la famille PPG_CLASS1_WB (X6089CR, X6089HA1, X6235), de X5975CIRE et X6019CIR (cyperméthrine 0,07 %) : classe 1 préventif, curatif du bois en service ; numéros et dates d’AMM non lus"`; actuel=`"14.09.2017 : procès-verbal du comité d’experts de l’Anses : examen des demandes de premières AMM de la famille PPG_CLASS1_WB (X6089CR, X6089HA1, X6235), de X5975CIRE et X6019CIR (cyperméthrine 0,07 %) : classe 1 préventif, curatif du bois en service ; numéros "`
+- `$.nodes[8].periods[3].tip` — value: dérivé=`"04.05.2021 : liste CTB-P+ (FCBA, DQ-CERT/21-079) : Xylophène Préventif EX 2002 (cyperméthrine 0,6 %), Xylophène Préventif EXO 1000 Plus, AXIL 3000, Hydrokoat 6 (cyperméthrine) certifiés ; liste « curatifs et préventifs en œuvre » du 21.01.2021 : Xylophène Curatif CIF 2010 (cyperméthrine 1,2 %), XYL CE 2000"`; actuel=`"04.05.2021 : liste CTB-P+ (FCBA, DQ-CERT/21-079) : Xylophène Préventif EX 2002 (cyperméthrine 0,6 %), Xylophène Préventif EXO 1000 Plus, AXIL 3000, Hydrokoat 6 (cyperméthrine) certifiés ; liste « curatifs et préventifs en œuvre » du 21.01.2021 : Xylophène Cura"`
+- `$.nodes[8].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Poutres, charpentes, menuiseries"}]`
+- `$.nodes[8].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[9].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[9].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[9].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[9].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Bois de structure, menuiseries ext., sciages frais"}]`
+- `$.nodes[9].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[10].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[10].milestones[0].tip` — value: dérivé=`"22.11.2023 : publication du règlement d’exécution (UE) 2023/2596 du 21.11.2023 ; considérant 10 : le tébuconazole, couramment utilisé avec le propiconazole contre le bleuissement, est très persistant (vP) et toxique (T) et répond au critère de substitution de l’art. 10, § 1, point d) du règlement 528/2012"`; actuel=`"01.04.2010 : date d’inscription du tébuconazole à l’annexe I de la directive 98/8/CE, TP8 (directive 2008/86/CE du 05.09.2008) ; la fiche INRS 314 donne « du 31 mars 2012 au 31 mars 2020 » (date de conformité 31.03.2012)"`
+- `$.nodes[10].milestones[0].y` — value: dérivé=`2023.9`; actuel=`2010.2`
+- `$.nodes[10].milestones[1].tip` — value: dérivé=`"01.04.2010 : date d’inscription du tébuconazole à l’annexe I de la directive 98/8/CE, TP8 (directive 2008/86/CE du 05.09.2008) ; la fiche INRS 314 donne « du 31 mars 2012 au 31 mars 2020 » (date de conformité 31.03.2012)"`; actuel=`"31.03.2020 : échéance initiale de l’approbation TP8 ; demande de renouvellement du 27.09.2018 ; reports successifs : 30.09.2022, 30.06.2026, puis 30.06.2027"`
+- `$.nodes[10].milestones[1].y` — value: dérivé=`2010.2`; actuel=`2020.2`
+- `$.nodes[10].milestones[2].tip` — value: dérivé=`"31.03.2020 : échéance initiale de l’approbation TP8 ; demande de renouvellement du 27.09.2018 ; reports successifs : 30.09.2022, 30.06.2026, puis 30.06.2027"`; actuel=`"22.11.2023 : publication du règlement d’exécution (UE) 2023/2596 du 21.11.2023 ; considérant 10 : le tébuconazole, couramment utilisé avec le propiconazole contre le bleuissement, est très persistant (vP) et toxique (T) et répond au critère de substitution de l’art. 10, § 1, point d) du règlement 52"`
+- `$.nodes[10].milestones[2].y` — value: dérivé=`2020.2`; actuel=`2023.9`
+- `$.nodes[10].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[10].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[10].periods[3].tip` — value: dérivé=`"04.05.2021 : liste CTB-P+ : tébuconazole dans Xylophène Préventif EX 2002 (0,37 %), Tanalith E 3474 / 8001 (cuivre + tébuconazole 0,16–0,18 %, autoclave, classes 1 à 4 ; AMM FR-2016-0003 puis FR-2018-0064), Korasit NG, Resistol 6216, Xylophène Curatif CIF 2010 (0,74 %), Xyl Sorx 2000 (0,05 %)"`; actuel=`"04.05.2021 : liste CTB-P+ : tébuconazole dans Xylophène Préventif EX 2002 (0,37 %), Tanalith E 3474 / 8001 (cuivre + tébuconazole 0,16–0,18 %, autoclave, classes 1 à 4 ; AMM FR-2016-0003 puis FR-2018-0064), Korasit NG, Resistol 6216, Xylophène Curatif CIF 2010"`
+- `$.nodes[10].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Charpentes, menuiseries, terrasses et poteaux"}]`
+- `$.nodes[10].usages` — length: dérivé=`0`; actuel=`4`
+- `$.nodes[11].label` — value: dérivé=`"Arsenic et composés minéraux (régime 2004)"`; actuel=`"Arsenic et composés minéraux"`
+- `$.nodes[11].last` — value: dérivé=`2006.7`; actuel=`2007.7`
+- `$.nodes[11].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[11].periods[0].tip` — value: dérivé=`"Arsenic (composant du CCA) : plage reprise de la planche 01. Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les années 1940 ; « en 1941, 90 % de toute l’imprégnation du bois en Suède » l’utilisait (Boliden 100 ans, partie 2) ; premier repère français : 1958 (Volgelsheim, BASIAS) Plage indicative : bornes de nature différente ou continuité non démontrée. 1958 est un repère français, pas une fin d’usage en Suède."`; actuel=`"Arsenic (composant du CCA) : plage reprise de la planche 01. Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les années 1940 ; « en 1941, 90"`
+- `$.nodes[11].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[11].periods[2].tip` — value: dérivé=`"17.12.2004 : arsenic et composés minéraux dans la liste de l’annexe II de l’arrêté (présence dans la liste). 17.11.2004 : décret n° 2004-1227, art. 1 : interdiction de mettre sur le marché le bois traité avec des composés de l’arsenic ; art. 2 et 3 : dérogation pour le CCA de type C, par vide ou pression, en installation de la rubrique 2415, usage professionnel et industriel à des fins de sécurité structurelle (charpentes de bâtiments publics, agricoles, administratifs et industriels, ponts, bois d’œuvre en eaux douces et saumâtres, glissières autoroutières, poteaux de transmission, traverses de chemin de fer souterrain, etc.). Exclus : habitation, contact cutané répété, eaux marines, contact alimentaire. Décret abrogé en 2007, sauf art. 6 (AIDA). ACA, ACZA et arséniates de sodium : aucun usage sur bois en France attesté dans les sources lues."`; actuel=`"17.12.2004 : arsenic et composés minéraux dans la liste de l’annexe II de l’arrêté (présence dans la liste). 17.11.2004 : décret n° 2004-1227, art. 1 : interdiction de mettre sur le marché le bois traité avec des composés de l’arsenic ; art. 2 et 3 : dérogatio"`
+- `$.nodes[11].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[12].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[12].label` — value: dérivé=`"Hydrocarbures aromatiques polycycliques"`; actuel=`"Hydrocarbures aromatiques polycycliques (HAP)"`
+- `$.nodes[12].last` — value: dérivé=`2027.0`; actuel=`2029.8`
+- `$.nodes[12].milestones[0].tip` — value: dérivé=`"07.08.1997 : arrêté relatif aux limitations de mise sur le marché et d’emploi de certains produits (seuils benzo[a]pyrène < 0,005 % et phénols extractibles < 3 %, repris par REACH annexe XVII, entrée 31). Abrogé par l’arrêté du 18.12.2018, art. 5 (JORF du 11.01.2019), sans régime résiduel dans cet article ; entrée en vigueur de l’arrêté de 2018 le 23.04.2019 (art. 6)."`; actuel=`"07.08.1997 : arrêté relatif aux limitations de mise sur le marché et d’emploi de certains produits (seuils benzo[a]pyrène < 0,005 % et phénols extractibles < 3 %, repris par REACH annexe XVII, entrée 31). Abrogé par l’arrêté du 18.12.2018, art. 5 (JORF du 11.01.2019), sans régime résiduel dans cet a"`
+- `$.nodes[12].milestones[2].tip` — value: dérivé=`"23.04.2019 : arrêté du 18.12.2018, art. 2 : interdiction de mise sur le marché et d’installation de bois traité, y compris d’occasion, quelle que soit la date du traitement ; art. 3 : dérogations pour les traverses de chemin de fer (usage et réemploi pour le même usage) et, jusqu’au 23.10.2019, pour les poteaux électriques ou de télécommunications ; art. 4 : déchet dangereux, valorisation matière interdite."`; actuel=`"23.04.2019 : arrêté du 18.12.2018, art. 2 : interdiction de mise sur le marché et d’installation de bois traité, y compris d’occasion, quelle que soit la date du traitement ; art. 3 : dérogations pour les traverses de chemin de fer (usage et réemploi pour le même usage) et, jusqu’au 23.10.2019, pour"`
+- `$.nodes[12].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[12].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[12].periods[0].tip` — value: dérivé=`"Composant de la créosote (HAP) : plage reprise de la planche 01. 1865 : attestation française (Compagnie de l’Est) → 28.12.2026 : fin de la dérogation de traitement des traverses ferroviaires (la plage ne vaut que pour cet usage ; autres usages : jalons) Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Composant de la créosote (HAP) : plage reprise de la planche 01. 1865 : attestation française (Compagnie de l’Est) → 28.12.2026 : fin de la dérogation de traitement des traverses ferroviaires (la plage ne vaut que pour cet usage ; autres usages : jalons) Plage"`
+- `$.nodes[12].periods[1].tip` — value: dérivé=`"Groupe HAP sans congénère nommé dans l’annexe II (« composant de la créosote »). Repères distincts, lus dans les textes UE : REACH annexe XVII, entrée 31 (réglt 552/2009) : benzo[a]pyrène < 50 mg/kg (0,005 %) et phénols extractibles < 3 % pour les traitements dérogatoires ; directive 2011/71/UE, considérant 9 : fluoranthène, phénanthrène et pyrène jugés vPvB par le RAC, anthracène PBT (ce n’est pas un traceur analytique). Applicabilité de l’arrêté du 17.12.2004 (installations déclarées, rubrique 2415) : prescriptions des annexes I à III à compter du 03.06.2005 (synthèse AT 2415 ; JO du 02.02.2005)."`; actuel=`"Groupe HAP sans congénère nommé dans l’annexe II (« composant de la créosote »). Repères distincts, lus dans les textes UE : REACH annexe XVII, entrée 31 (réglt 552/2009) : benzo[a]pyrène < 50 mg/kg (0,005 %) et phénols extractibles < 3 % pour les traitements "`
+- `$.nodes[12].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[13].last` — value: dérivé=`2005.8`; actuel=`2012.8`
+- `$.nodes[13].milestones[1].tip` — value: dérivé=`"30.05.2007 — France : fin d’utilisation des stocks de produits phytopharmaceutiques contenant de l’endosulfan. Avis JORF du 22.02.2006, NOR AGRG0600346V, lu : retrait des AMM à compter du 01.06.2006 ; fin de distribution le 31.12.2006 ; fin d’utilisation le 30.05.2007. UE : décision 2005/864/CE, article 2(1), retrait au plus tard le 02.06.2006 ; article 3(a), délai de grâce au plus tard le 02.06.2007. Repères phytopharmaceutiques, pas preuve d’un usage de préservation du bois."`; actuel=`"30.05.2007 — France : fin d’utilisation des stocks de produits phytopharmaceutiques contenant de l’endosulfan. Avis JORF du 22.02.2006, NOR AGRG0600346V, lu : retrait des AMM à compter du 01.06.2006 ; fin de distribution le 31.12.2006 ; fin d’utilisation le 30.05.2007. UE : décision 2005/864/CE, art"`
+- `$.nodes[13].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[13].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Début flou : endosulfan développé dans les années 1950, introduit aux États-Unis en 1954 par Hoechst (ATSDR) ; cité comme produit de préservation du bois par la convention de Stockholm, sans pays ni date. En France, l’Ineris (2006) ne rapporte que des usages de pesticide agricole : aucun usage sur bois documenté hors liste → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Gris : usage hors France. Début flou : endosulfan développé dans les années 1950, introduit aux États-Unis en 1954 par Hoechst (ATSDR) ; cité comme produit de préservation du bois par la convention de Stockholm, sans pays ni date. En France, l’Ineris (2006) ne"`
+- `$.nodes[13].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[14].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[14].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Début flou : malathion produit commercialement dès 1950 par American Cyanamid, homologué aux États-Unis en 1956 (ATSDR ; substance, pas le bois) → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Aucun repère d’usage pour le bois lu. Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Gris : usage hors France. Début flou : malathion produit commercialement dès 1950 par American Cyanamid, homologué aux États-Unis en 1956 (ATSDR ; substance, pas le bois) → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Au"`
+- `$.nodes[14].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[15].label` — value: dérivé=`"Naphténate de tributylétain"`; actuel=`"Naphténate de tributylétain (TBTN)"`
+- `$.nodes[15].last` — value: dérivé=`2005.8`; actuel=`2010.5`
+- `$.nodes[15].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[15].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[15].periods[1].tip` — value: dérivé=`"Le point de 1989 est une part de marché estimée (environ 20 % des usages du TBT dans les produits de préservation du bois à la fin des années 1980), pas un début ; la fin vers 1997 est déduite de « depuis au moins huit ans » dans une fiche de 2005, qui note aussi TBTO et TBTN « largement utilisés jusqu’au début des années 1990 » (Ineris 2005) ; fin non réglementaire"`; actuel=`"Le point de 1989 est une part de marché estimée (environ 20 % des usages du TBT dans les produits de préservation du bois à la fin des années 1980), pas un début ; la fin vers 1997 est déduite de « depuis au moins huit ans » dans une fiche de 2005, qui note au"`
+- `$.nodes[15].periods[2].tip` — value: dérivé=`"Naphténate de tributylétain : présent dans la liste de l’annexe II de l’arrêté du 17.12.2004 (version en vigueur depuis le 03.02.2005) Applicabilité de l’arrêté du 17.12.2004 (installations déclarées, rubrique 2415) : prescriptions des annexes I à III à compter du 03.06.2005 (synthèse AT 2415 ; JO du 02.02.2005)."`; actuel=`"Naphténate de tributylétain : présent dans la liste de l’annexe II de l’arrêté du 17.12.2004 (version en vigueur depuis le 03.02.2005) Applicabilité de l’arrêté du 17.12.2004 (installations déclarées, rubrique 2415) : prescriptions des annexes I à III à compte"`
+- `$.nodes[15].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[16].label` — value: dérivé=`"Azaconazole (triazole)"`; actuel=`"Azaconazole"`
+- `$.nodes[16].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[16].periods[0].tip` — value: dérivé=`"Gris : usage hors France. 1986 : Mueldermans et al. (Janssen, Belgique) présentent l’azaconazole comme un nouveau fongicide pour la préservation du bois ; 10.03.1987 : brevet US 4 648 988 (Janssen) sur des liquides de préservation du bois diluables à l’eau, à base d’azole → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II)."`; actuel=`"Gris : usage hors France. 1986 : Mueldermans et al. (Janssen, Belgique) présentent l’azaconazole comme un nouveau fongicide pour la préservation du bois ; 10.03.1987 : brevet US 4 648 988 (Janssen) sur des liquides de préservation du bois diluables à l’eau, à "`
+- `$.nodes[16].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[17].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[17].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Début flou : essai de terrain USFS du fipronil (Termidor 80 WG) établi en 1994 (termiticide du sol, pas préservation du bois). Brevet US 6 534 529 : usage du fipronil contre les xylophages du bois déjà connu (EP 295 117, US 5 232 940 ; dates non lues) → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Gris : usage hors France. Début flou : essai de terrain USFS du fipronil (Termidor 80 WG) établi en 1994 (termiticide du sol, pas préservation du bois). Brevet US 6 534 529 : usage du fipronil contre les xylophages du bois déjà connu (EP 295 117, US 5 232 940 "`
+- `$.nodes[17].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[18].label` — value: dérivé=`"Chlorphénapyr"`; actuel=`"Chlorphénapyr / chlorfenapyr"`
+- `$.nodes[18].last` — value: dérivé=`2005.8`; actuel=`2025.3`
+- `$.nodes[18].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[18].periods[0].tip` — value: dérivé=`"Gris : usage hors France. 08.08.1997 : priorité US du brevet EP 0 895 839 (American Cyanamid) : protection du bois, des produits du bois et des ouvrages en bois contre les insectes xylophages par des arylpyrroles (dont le chlorfenapyr) → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Essai de terrain Phantom établi en 1996 : termiticide du sol."`; actuel=`"Gris : usage hors France. 08.08.1997 : priorité US du brevet EP 0 895 839 (American Cyanamid) : protection du bois, des produits du bois et des ouvrages en bois contre les insectes xylophages par des arylpyrroles (dont le chlorfenapyr) → 17.12.2004 : première "`
+- `$.nodes[18].periods[1].tip` — value: dérivé=`"Chlorphénapyr : présent dans la liste de l’annexe II de l’arrêté du 17.12.2004 (version en vigueur depuis le 03.02.2005) — La présence dans cette liste n’établit ni commercialisation en France, ni efficacité contre les termites. Réserve Ineris signalée par l’utilisateur : passage primaire exact à relire avant correction technique."`; actuel=`"Chlorphénapyr : présent dans la liste de l’annexe II de l’arrêté du 17.12.2004 (version en vigueur depuis le 03.02.2005) — La présence dans cette liste n’établit ni commercialisation en France, ni efficacité contre les termites. Réserve Ineris signalée par l’u"`
+- `$.nodes[18].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[19].label` — value: dérivé=`"Chlorpyrifos"`; actuel=`"Chlorpyrifos / chlorpyriphos"`
+- `$.nodes[19].last` — value: dérivé=`2005.8`; actuel=`2026.9`
+- `$.nodes[19].milestones[0].tip` — value: dérivé=`"30.09.2026 · UE — Chlorpyrifos (chlorpyriphos) : inscription à l’annexe I, partie A, du règlement POP (UE) 2019/1021 par le règlement délégué (UE) 2026/1423. JO du 10.09.2026 ; art. 2 : entrée en vigueur le vingtième jour suivant la publication, date calculée au 30.09.2026. Inscription sans dérogations spécifiques (considérant 5). Annexe : renvoi à l’article 4, § 1, b), pour les concentrations ≤ 0,01 mg/kg dans des substances, mélanges ou articles (traces non intentionnelles ; pas une autorisation de traitement). Texte non spécifique au bois ; ne prouve pas un usage sur bois et ne date pas sa fin. Voir Sources · 26."`; actuel=`"30.09.2026 · UE — Chlorpyrifos (chlorpyriphos) : inscription à l’annexe I, partie A, du règlement POP (UE) 2019/1021 par le règlement délégué (UE) 2026/1423. JO du 10.09.2026 ; art. 2 : entrée en vigueur le vingtième jour suivant la publication, date calculée au 30.09.2026. Inscription sans dérogati"`
+- `$.nodes[19].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[19].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[20].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[20].label` — value: dérivé=`"Cuivre et composés (en Cu)"`; actuel=`"Cuivre et composés"`
+- `$.nodes[20].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[20].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[20].periods[0].tip` — value: dérivé=`"1838 : procédé Boucherie (France), injection de sulfate de cuivre dans poteaux et traverses → plage ouverte, arrêtée au 22.11.2026 (audit) ; cuivre encore présent dans des produits de la liste CTB-P+ (04.05.2021). Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"1838 : procédé Boucherie (France), injection de sulfate de cuivre dans poteaux et traverses → plage ouverte, arrêtée au 22.11.2026 (audit) ; cuivre encore présent dans des produits de la liste CTB-P+ (04.05.2021). Plage indicative : bornes de nature différente"`
+- `$.nodes[20].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[21].label` — value: dérivé=`"Chrome et composés (en Cr)"`; actuel=`"Chrome et composés"`
+- `$.nodes[21].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[21].periods[0].tip` — value: dérivé=`"Chrome (composant du CCA, cuivre-chrome-arsenic) : plage reprise de la planche 01. Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les années 1940 ; « en 1941, 90 % de toute l’imprégnation du bois en Suède » l’utilisait (Boliden 100 ans, partie 2) ; premier repère français : 1958 (Volgelsheim, BASIAS) Plage indicative : bornes de nature différente ou continuité non démontrée. 1958 est un repère français, pas une fin d’usage en Suède."`; actuel=`"Chrome (composant du CCA, cuivre-chrome-arsenic) : plage reprise de la planche 01. Gris : usage hors France. Suède : le sel Boliden (méthode K 33, inventeur Bo Häger, diplômé de l’Institut royal de technologie en 1933, d’où le nom) est développé dans les année"`
+- `$.nodes[21].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[21].periods[1].tip` — value: dérivé=`"Chrome (composant du CCA, cuivre-chrome-arsenic) : plage reprise de la planche 01. 1958 : traitement au Boliden K33 à Volgelsheim (FR) → 01.09.2006 : sortie des composants du CCA du TP8 (ECHA/RAC) Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Chrome (composant du CCA, cuivre-chrome-arsenic) : plage reprise de la planche 01. 1958 : traitement au Boliden K33 à Volgelsheim (FR) → 01.09.2006 : sortie des composants du CCA du TP8 (ECHA/RAC) Plage indicative : bornes de nature différente ou continuité no"`
+- `$.nodes[21].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[22].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[22].label` — value: dérivé=`"Étain et composés (en Sn)"`; actuel=`"Étain et composés"`
+- `$.nodes[22].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[22].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[22].periods[1].tip` — value: dérivé=`"Étain hors naphténate : repère de la famille du tributylétain (TBTO et TBTN, Ineris 2005). Le point de 1989 est une part de marché estimée (environ 20 % des usages du TBT dans les produits de préservation du bois à la fin des années 1980), pas un début ; la fin vers 1997 est déduite de « depuis au moins huit ans » dans une fiche de 2005, qui note aussi TBTO et TBTN « largement utilisés jusqu’au début des années 1990 » (Ineris 2005) ; fin non réglementaire"`; actuel=`"Étain hors naphténate : repère de la famille du tributylétain (TBTO et TBTN, Ineris 2005). Le point de 1989 est une part de marché estimée (environ 20 % des usages du TBT dans les produits de préservation du bois à la fin des années 1980), pas un début ; la fi"`
+- `$.nodes[22].periods[3].open` — only in graph.json: dérivé=`null`; actuel=`true`
+- `$.nodes[22].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[23].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[23].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[23].periods[1].tip` — value: dérivé=`"04.10.1992 : le décret n° 92-1074, art. 8, atteste l’usage pour la protection du bois dans des installations classées (rubrique 81 quater), avec une dérogation de 18 mois → 04.04.1994 ; art. 9 : traitement termiticide des maçonneries et sols jusqu’au 04.10.1994"`; actuel=`"04.10.1992 : le décret n° 92-1074, art. 8, atteste l’usage pour la protection du bois dans des installations classées (rubrique 81 quater), avec une dérogation de 18 mois → 04.04.1994 ; art. 9 : traitement termiticide des maçonneries et sols jusqu’au 04.10.199"`
+- `$.nodes[23].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[24].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[24].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[24].periods[1].tip` — value: dérivé=`"25.10.1972 : arrêté du 02.10.1972 interdisant la dieldrine en agriculture ; elle a ensuite encore été utilisée contre les insectes xylophages et les termites → 1994 : interdiction totale (INRS FT 189 ; Ineris : octobre 1994) ; le décret 92-1074 ne vise que le termiticide des sols et maçonneries (art. 9), pas le bois"`; actuel=`"25.10.1972 : arrêté du 02.10.1972 interdisant la dieldrine en agriculture ; elle a ensuite encore été utilisée contre les insectes xylophages et les termites → 1994 : interdiction totale (INRS FT 189 ; Ineris : octobre 1994) ; le décret 92-1074 ne vise que le "`
+- `$.nodes[24].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[25].label` — value: dérivé=`"Chlordane (+ heptachlore, endrine)"`; actuel=`"Chlordane"`
+- `$.nodes[25].last` — value: dérivé=`1947.8`; actuel=`1992.8`
+- `$.nodes[25].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[25].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[26].label` — value: dérivé=`"Cyproconazole (triazole)"`; actuel=`"Cyproconazole"`
+- `$.nodes[26].milestones[0].tip` — value: dérivé=`"29.04.2014 : règlement d’exécution (UE) n° 438/2014 (JOUE L 128 du 30.04.2014) approuvant le cyproconazole comme substance active existante en TP8 ; date d’approbation et fin d’approbation non lues ; Ineris 2021 le classe parmi les cinq fongicides marquants en matière de substitution ; aucun début d’usage sur bois en France sourcé"`; actuel=`"29.04.2014 : règlement d’exécution (UE) n° 438/2014 (JOUE L 128 du 30.04.2014) approuvant le cyproconazole comme substance active existante en TP8 ; date d’approbation et fin d’approbation non lues ; Ineris 2021 le classe parmi les cinq fongicides marquants en matière de substitution ; aucun début d"`
+- `$.nodes[26].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[26].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[26].periods[0].tip` — value: dérivé=`"01.11.2015 : début de l’approbation TP8 du cyproconazole (règlement d’exécution (UE) n° 438/2014) → 31.10.2020 : fin d’approbation, expirée à la date du rapport (Ineris, 24.05.2021). Usage en France attesté en 2017 : un produit TP8 (0,1 %). La plage est la période d’approbation ; elle ne date ni le début ni la fin de l’usage. Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"01.11.2015 : début de l’approbation TP8 du cyproconazole (règlement d’exécution (UE) n° 438/2014) → 31.10.2020 : fin d’approbation, expirée à la date du rapport (Ineris, 24.05.2021). Usage en France attesté en 2017 : un produit TP8 (0,1 %). La plage est la pér"`
+- `$.nodes[26].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[27].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[27].last` — value: dérivé=`2029.0`; actuel=`2029.6`
+- `$.nodes[27].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[27].periods[0].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[27].periods[0].tip` — value: dérivé=`"01.02.2014 : début de l’approbation TP8 du carbonate de cuivre basique (directive 2012/2/UE) → plage ouverte, arrêtée au 22.11.2026 (audit) ; expiration initiale 31.01.2024 reportée au 31.07.2029 (décision 2026/576). La plage est la période d’approbation ; usage en France attesté en 2017 (4 produits TP8, 665 t). Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"01.02.2014 : début de l’approbation TP8 du carbonate de cuivre basique (directive 2012/2/UE) → plage ouverte, arrêtée au 22.11.2026 (audit) ; expiration initiale 31.01.2024 reportée au 31.07.2029 (décision 2026/576). La plage est la période d’approbation ; usa"`
+- `$.nodes[27].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[28].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[28].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[29].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[29].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[30].milestones[0].tip` — value: dérivé=`"20.11.2019 : règlement d’exécution (UE) 2019/677 du 29.04.2019 (JOUE L 114 du 30.04.2019) : non-renouvellement de l’approbation du chlorothalonil comme produit phytopharmaceutique ; autorisations retirées au plus tard le 20.11.2019, délai de grâce au plus tard le 20.05.2020. Ce texte ne vise pas la préservation du bois ; le chlorothalonil n’est pas inclus en TP6 (décision 2008/809/CE)."`; actuel=`"20.11.2019 : règlement d’exécution (UE) 2019/677 du 29.04.2019 (JOUE L 114 du 30.04.2019) : non-renouvellement de l’approbation du chlorothalonil comme produit phytopharmaceutique ; autorisations retirées au plus tard le 20.11.2019, délai de grâce au plus tard le 20.05.2020. Ce texte ne vise pas la "`
+- `$.nodes[30].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[30].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[31].future` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[31].label` — value: dérivé=`"Penflufène (carboxamide)"`; actuel=`"Penflufène"`
+- `$.nodes[31].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[31].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[32].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[32].periods[0].prov` — value: dérivé=`true`; actuel=`false`
+- `$.nodes[32].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Plans de travail, portes, mobilier, sols stratifiés"}]`
+- `$.nodes[32].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[33].milestones[0].tip` — value: dérivé=`"29.05.2006 : arrêté relatif à la réduction des émissions de composés organiques volatils (peintures et vernis) ; interdiction de mise sur le marché au-delà des valeurs limites de l’annexe II ; dates d’application (annexe II) non lues ; décret n° 2006-623 du 29.05.2006 abrogé par le décret n° 2007-397"`; actuel=`"29.05.2006 : arrêté relatif à la réduction des émissions de composés organiques volatils (peintures et vernis) ; interdiction de mise sur le marché au-delà des valeurs limites de l’annexe II ; dates d’application (annexe II) non lues ; décret n° 2006-623 du 29.05.2006 abrogé par le décret n° 2007-39"`
+- `$.nodes[33].milestones[1].tip` — value: dérivé=`"01.01.2012 : décret n° 2011-321 : étiquette d’émission pour les peintures et vernis d’usage intérieur ; 01.09.2013 pour les produits déjà sur le marché"`; actuel=`"01.01.2007 — COV, phase I : pour la sous-catégorie e (vernis et lasures de finition), 150 g/L en phase aqueuse et 500 g/L en phase solvant ; autres catégories : autres plafonds."`
+- `$.nodes[33].milestones[1].y` — value: dérivé=`2012.0`; actuel=`2007.0`
+- `$.nodes[33].milestones[2].tip` — value: dérivé=`"01.01.2007 — COV, phase I : pour la sous-catégorie e (vernis et lasures de finition), 150 g/L en phase aqueuse et 500 g/L en phase solvant ; autres catégories : autres plafonds."`; actuel=`"01.01.2010 — COV, phase II : sous-catégorie e, 130 g/L en phase aqueuse et 400 g/L en phase solvant. Teneur dans le produit prêt à l’emploi."`
+- `$.nodes[33].milestones[2].y` — value: dérivé=`2007.0`; actuel=`2010.0`
+- `$.nodes[33].milestones[3].tip` — value: dérivé=`"01.01.2010 — COV, phase II : sous-catégorie e, 130 g/L en phase aqueuse et 400 g/L en phase solvant. Teneur dans le produit prêt à l’emploi."`; actuel=`"01.01.2012 : décret n° 2011-321 : étiquette d’émission pour les peintures et vernis d’usage intérieur ; 01.09.2013 pour les produits déjà sur le marché"`
+- `$.nodes[33].milestones[3].y` — value: dérivé=`2010.0`; actuel=`2012.0`
+- `$.nodes[33].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[33].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Volets, fenêtres, bardages, garde-corps, parquets"}]`
+- `$.nodes[33].usages` — length: dérivé=`0`; actuel=`3`
+- `$.nodes[34].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[34].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Terrasses, parquets huilés ou cirés, plans de travail"}]`
+- `$.nodes[34].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[35].last` — value: dérivé=`2025.9`; actuel=`2026.6`
+- `$.nodes[35].milestones[1].tip` — value: dérivé=`"06.08.2026 : règlement (UE) 2023/1464 du 14.07.2023, REACH annexe XVII, entrée 77, § 1. Après cette date, mise sur le marché interdite si l’émission de formaldéhyde mesurée selon l’appendice 14 dépasse 0,062 mg/m³ pour les articles à base de bois et les meubles, ou 0,080 mg/m³ pour les autres articles. Exceptions prévues au texte : présence exclusivement naturelle, usage exclusivement extérieur, certains articles de construction extérieurs sans émission dans l’air intérieur, usage industriel/professionnel sans exposition du grand public, et catégories expressément énumérées (entrée 72, biocides, dispositifs médicaux, EPI, contact alimentaire, articles d’occasion)."`; actuel=`"06.08.2026 : règlement (UE) 2023/1464 du 14.07.2023, REACH annexe XVII, entrée 77, § 1. Après cette date, mise sur le marché interdite si l’émission de formaldéhyde mesurée selon l’appendice 14 dépasse 0,062 mg/m³ pour les articles à base de bois et les meubles, ou 0,080 mg/m³ pour les autres articl"`
+- `$.nodes[35].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[35].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Aggloméré, MDF, contreplaqués intérieurs"}]`
+- `$.nodes[35].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[36].last` — value: dérivé=`2025.9`; actuel=`2026.6`
+- `$.nodes[36].milestones[1].tip` — value: dérivé=`"06.08.2026 : règlement (UE) 2023/1464, REACH annexe XVII, entrée 77, § 1. Même restriction fondée sur l’émission de formaldéhyde par l’article fini : 0,062 mg/m³ pour les articles à base de bois et les meubles ; 0,080 mg/m³ pour les autres articles, selon l’appendice 14. Le texte vise le formaldéhyde et les substances qui en libèrent ; il ne fixe pas une limite de teneur propre à la résine MF. Exceptions : voir le texte réglementaire."`; actuel=`"06.08.2026 : règlement (UE) 2023/1464, REACH annexe XVII, entrée 77, § 1. Même restriction fondée sur l’émission de formaldéhyde par l’article fini : 0,062 mg/m³ pour les articles à base de bois et les meubles ; 0,080 mg/m³ pour les autres articles, selon l’appendice 14. Le texte vise le formaldéhyd"`
+- `$.nodes[36].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[36].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[36].periods[1].tip` — value: dérivé=`"Attestation datée retenue provisoirement : 1939. 1939 : repère provisoire lié au développement des résines MF et à leurs applications au bois, notamment les contreplaqués. Référence hors France ; première commercialisation française non établie. La continuité jusqu’en 2026 n’est pas démontrée."`; actuel=`"Attestation datée retenue provisoirement : 1939. 1939 : repère provisoire lié au développement des résines MF et à leurs applications au bois, notamment les contreplaqués. Référence hors France ; première commercialisation française non établie. La continuité "`
+- `$.nodes[36].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"Panneaux hydrofuges, surfaces mélaminées"}]`
+- `$.nodes[36].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[37].milestones[0].tip` — value: dérivé=`"24.08.2023 : règlement (UE) 2020/1149 du 03.08.2020, REACH annexe XVII, entrée 74 : formation obligatoire pour l’utilisation industrielle et professionnelle de diisocyanates en concentration ≥ 0,1 % ; colles polyuréthane et pMDI concernées par rattachement (texte de l’entrée non lu) ; nature : date de texte (UE)"`; actuel=`"24.08.2023 : règlement (UE) 2020/1149 du 03.08.2020, REACH annexe XVII, entrée 74 : formation obligatoire pour l’utilisation industrielle et professionnelle de diisocyanates en concentration ≥ 0,1 % ; colles polyuréthane et pMDI concernées par rattachement (texte de l’entrée non lu) ; nature : date "`
+- `$.nodes[37].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[37].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Lamellé-collé, OSB, contreplaqués extérieurs"}]`
+- `$.nodes[37].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[38].milestones[0].tip` — value: dérivé=`"17.11.2004 : décret n° 2004-1227, titre III : pentabromodiphényléther et octabromodiphényléther interdits à plus de 0,1 % en masse comme substances, préparations ou retardateurs de flammes ; date de publication et d’entrée en vigueur non lue"`; actuel=`"30.06.1983 — Classement français de réaction au feu : date de l’arrêté de 1983, cité à l’article 10 de l’arrêté de 2002."`
+- `$.nodes[38].milestones[0].y` — value: dérivé=`2004.9`; actuel=`1983.5`
+- `$.nodes[38].milestones[1].tip` — value: dérivé=`"30.06.1983 — Classement français de réaction au feu : date de l’arrêté de 1983, cité à l’article 10 de l’arrêté de 2002."`; actuel=`"21.11.2002 — Euroclasses : date de l’arrêté de 2002 ; abrogation de l’arrêté de 1983 au 01.01.2003. Classement des produits, pas interdiction d’un ignifugeant."`
+- `$.nodes[38].milestones[1].y` — value: dérivé=`1983.5`; actuel=`2002.9`
+- `$.nodes[38].milestones[2].tip` — value: dérivé=`"21.11.2002 — Euroclasses : date de l’arrêté de 2002 ; abrogation de l’arrêté de 1983 au 01.01.2003. Classement des produits, pas interdiction d’un ignifugeant."`; actuel=`"17.11.2004 : décret n° 2004-1227, titre III : pentabromodiphényléther et octabromodiphényléther interdits à plus de 0,1 % en masse comme substances, préparations ou retardateurs de flammes ; date de publication et d’entrée en vigueur non lue"`
+- `$.nodes[38].milestones[2].y` — value: dérivé=`2002.9`; actuel=`2004.9`
+- `$.nodes[38].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[38].periods[0].prov` — value: dérivé=`true`; actuel=`false`
+- `$.nodes[38].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://wikipedia.org","text":"Panneaux et bardages d’ERP, plafonds, décors scéniques"}]`
+- `$.nodes[38].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[39].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[39].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[39].periods[1].tip` — value: dérivé=`"Attestation datée retenue provisoirement : 1935. Milieu des années 1930 : repère provisoire de disponibilité commerciale de produits hydrofuges pénétrants pour le bois. Référence historique internationale ; première commercialisation française non établie. La continuité jusqu’en 2026 n’est pas démontrée."`; actuel=`"Attestation datée retenue provisoirement : 1935. Milieu des années 1930 : repère provisoire de disponibilité commerciale de produits hydrofuges pénétrants pour le bois. Référence historique internationale ; première commercialisation française non établie. La "`
+- `$.nodes[39].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://codifab.fr","text":"OSB, MDF, aggloméré, terrasses, bardages"}]`
+- `$.nodes[39].usages` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[40].label` — value: dérivé=`"Autres auxiliaires de formulation"`; actuel=`"Auxiliaires de formulation"`
+- `$.nodes[40].modes` — length: dérivé=`0`; actuel=`2`
+- `$.nodes[40].periods[1].prov` — value: dérivé=`false`; actuel=`true`
+- `$.nodes[40].periods[1].tip` — value: dérivé=`"Attestation datée retenue provisoirement : 1969. 1969 : repère provisoire de produit de traitement aqueux de surfaces en bois ; ce repère ne date pas l’introduction de MIT/BIT ni des tensioactifs dans toutes les formulations. Référence hors France ; première commercialisation française non établie."`; actuel=`"Attestation datée retenue provisoirement : 1969. 1969 : repère provisoire de produit de traitement aqueux de surfaces en bois ; ce repère ne date pas l’introduction de MIT/BIT ni des tensioactifs dans toutes les formulations. Référence hors France ; première c"`
+- `$.nodes[40].product_anchors` — only in graph.json: dérivé=`null`; actuel=`[{"href":"https://inrs.fr","text":"Lasures et peintures aqueuses, colles liquides"}]`
+- `$.nodes[40].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[41].label` — value: dérivé=`"Solvants organiques (white spirit)"`; actuel=`"Solvants organiques"`
+- `$.nodes[41].modes` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[41].periods[0].tip` — value: dérivé=`"Gris : usage hors France. Début flou : solvant Stoddard mis au point en 1924, employé en nettoyage à sec dès 1928 (substance, pas le bois) ; le white spirit sert de solvant porteur de produits de préservation du bois (procédé LOSP, brevet US 8 927 063) ; aucune date de début d’usage pour le bois lue → 17.12.2004 : première attestation française (présence dans la liste de l’annexe II). Plage indicative : bornes de nature différente ou continuité non démontrée."`; actuel=`"Gris : usage hors France. Début flou : solvant Stoddard mis au point en 1924, employé en nettoyage à sec dès 1928 (substance, pas le bois) ; le white spirit sert de solvant porteur de produits de préservation du bois (procédé LOSP, brevet US 8 927 063) ; aucun"`
+- `$.nodes[41].usages` — length: dérivé=`0`; actuel=`1`
+- `$.nodes[42].block` — value: dérivé=`"T"`; actuel=`"A1s"`
+- `$.nodes[42].category` — value: dérivé=`"Paramètres et exposition"`; actuel=`"Préservation"`
+- `$.nodes[42].famLabel` — value: dérivé=`"Paramètres et exposition"`; actuel=`"Préservation"`
+- `$.nodes[42].family` — value: dérivé=`"Paramètres et exposition"`; actuel=`"Préservation"`
+- `$.nodes[42].id` — value: dérivé=`"pba"`; actuel=`"acb"`
+- `$.nodes[42].label` — value: dérivé=`"Acide 3-phénoxybenzoïque (3-PBA)"`; actuel=`"Systèmes cuivre–bore ammoniacaux (ACB)"`
+- `$.nodes[42].na` — types: dérivé=`"Métabolite de pyréthrinoïdes et biomarqueur d’exposition urinaire. Également évalué comme métabolite de la perméthrine dans le dossier européen de préservation du bois (TP8). Aucun usage intentionnel du 3-PBA comme traitement du bois n’est établi dans les sources consultées."`; actuel=`null`
+- `$.nodes[43].block` — value: dérivé=`"A1e"`; actuel=`"A1s"`
+- `$.nodes[43].category` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[43].famLabel` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[43].family` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[43].id` — value: dérivé=`"acide-arsenique"`; actuel=`"ccb"`
+- `$.nodes[43].label` — value: dérivé=`"Acide arsénique et sels inorganiques"`; actuel=`"Cuivre–chrome–bore (CCB)"`
+- `$.nodes[43].level` — value: dérivé=`"B"`; actuel=`"C"`
+- `$.nodes[43].score` — types: dérivé=`3`; actuel=`null`
+- `$.nodes[44].id` — value: dérivé=`"acide-borique"`; actuel=`"organochlores"`
+- `$.nodes[44].label` — value: dérivé=`"Acide borique"`; actuel=`"Organochlorés"`
+- `$.nodes[44].score` — types: dérivé=`2`; actuel=`null`
+- `$.nodes[45].block` — value: dérivé=`"T"`; actuel=`"A1s"`
+- `$.nodes[45].category` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Préservation"`
+- `$.nodes[45].famLabel` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Préservation"`
+- `$.nodes[45].family` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Préservation"`
+- `$.nodes[45].id` — value: dérivé=`"adjuvants"`; actuel=`"pyrethrinoides"`
+- `$.nodes[45].label` — value: dérivé=`"Adjuvants — cadre d’ensemble"`; actuel=`"Pyréthrinoïdes"`
+- `$.nodes[45].score` — types: dérivé=`null`; actuel=`2`
+- `$.nodes[46].block` — value: dérivé=`"A1e"`; actuel=`"A1s"`
+- `$.nodes[46].category` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[46].famLabel` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[46].family` — value: dérivé=`"Éléments et composés"`; actuel=`"Préservation"`
+- `$.nodes[46].id` — value: dérivé=`"anthracene"`; actuel=`"azoles"`
+- `$.nodes[46].label` — value: dérivé=`"Anthracène"`; actuel=`"Azoles / triazoles"`
+- `$.nodes[46].level` — value: dérivé=`"D"`; actuel=`"C"`
+- `$.nodes[46].na` — types: dérivé=`"constituant d’un mélange (créosote), pas un produit appliqué séparément"`; actuel=`null`
+- `$.nodes[46].score` — types: dérivé=`null`; actuel=`2`
+- `$.nodes[47].category` — value: dérivé=`"Préservation"`; actuel=`"Éléments et composés"`
+- `$.nodes[47].famLabel` — value: dérivé=`"Préservation"`; actuel=`"Éléments et composés"`
+- `$.nodes[47].family` — value: dérivé=`"Préservation"`; actuel=`"Éléments et composés"`
+- `$.nodes[47].id` — value: dérivé=`"arylpyrroles"`; actuel=`"organostanniques"`
+- `$.nodes[47].label` — value: dérivé=`"Arylpyrroles"`; actuel=`"Composés organostanniques"`
+- `$.nodes[47].score` — types: dérivé=`null`; actuel=`2`
+- `$.nodes[48].id` — value: dérivé=`"azoles"`; actuel=`"cyclodienes"`
+- `$.nodes[48].label` — value: dérivé=`"Azoles / triazoles"`; actuel=`"Organochlorés cyclodiènes"`
+- `$.nodes[48].score` — types: dérivé=`2`; actuel=`null`
+- `$.nodes[49].block` — value: dérivé=`"B2"`; actuel=`"B1"`
+- `$.nodes[49].category` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Liants et résines"`
+- `$.nodes[49].famLabel` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Liants et résines"`
+- `$.nodes[49].family` — value: dérivé=`"Fonctions et auxiliaires"`; actuel=`"Liants et résines"`
+- `$.nodes[49].id` — value: dérivé=`"bit"`; actuel=`"formaldehyde"`
+- `$.nodes[49].label` — value: dérivé=`"Benzisothiazolinone (BIT)"`; actuel=`"Formaldéhyde"`
+- `$.nodes[49].score` — types: dérivé=`null`; actuel=`1`
+- `$.nodes[50].block` — value: dérivé=`"A1e"`; actuel=`"T"`
+- `$.nodes[50].id` — value: dérivé=`"benzoapyrene"`; actuel=`"cov"`
+- `$.nodes[50].label` — value: dérivé=`"Benzo[a]pyrène"`; actuel=`"Composés organiques volatils (COV)"`
+- `$.nodes[50].level` — value: dérivé=`"D"`; actuel=`"C"`
+- `$.nodes[50].na` — types: dérivé=`"paramètre réglementaire, pas un produit de traitement du bois"`; actuel=`null`
+- `$.nodes[51].block` — value: dérivé=`"A1e"`; actuel=`"T"`
+- `$.nodes[51].category` — value: dérivé=`"Éléments et composés"`; actuel=`"Fonctions et auxiliaires"`
+- `$.nodes[51].famLabel` — value: dérivé=`"Éléments et composés"`; actuel=`"Fonctions et auxiliaires"`
+- `$.nodes[51].family` — value: dérivé=`"Éléments et composés"`; actuel=`"Fonctions et auxiliaires"`
+- `$.nodes[51].id` — value: dérivé=`"bore"`; actuel=`"adjuvants"`
+- `$.nodes[51].label` — value: dérivé=`"Bore et composés"`; actuel=`"Adjuvants — cadre d’ensemble"`
+- `$.nodes[51].score` — types: dérivé=`1`; actuel=`null`

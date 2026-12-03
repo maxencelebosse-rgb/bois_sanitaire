@@ -1,0 +1,116 @@
+id,label,category,level,empty_fields,missing_sources,orphan_unit_ids,invalid_relations,empty_href_links
+pba,Acide 3-phénoxybenzoïque (3-PBA),Paramètres et exposition,C,,no,,,
+acide-arsenique,Acide arsénique et sels inorganiques,Éléments et composés,B,,no,,,
+acide-borique,Acide borique,Préservation,C,,no,,,
+adjuvants,Adjuvants — cadre d’ensemble,Fonctions et auxiliaires,C,sources,yes,,,
+aldrine,Aldrine (HHDN),Préservation,C,,no,,,chap.aldrine.link; chap.aldrine.product.link
+anthracene,Anthracène,Éléments et composés,D,,no,,,
+arsenic,Arsenic et composés minéraux,Éléments et composés,C,sources,yes,,,chap.arsenic.link; chap.arsenic.product.link
+arylpyrroles,Arylpyrroles,Préservation,C,unit_routes,no,,,
+colles,Autres colles et liants,Liants et résines,C,,no,,,chap.colles.bar.link; chap.colles.link; chap.colles.product.link
+auxiliaires,Auxiliaires de formulation,Fonctions et auxiliaires,C,,no,,,chap.auxiliaires.bar.link; chap.auxiliaires.link; chap.auxiliaires.product.link
+azaconazole,Azaconazole,Préservation,C,,no,,,chap.azaconazole.link; chap.azaconazole.product.link
+azoles,Azoles / triazoles,Préservation,C,,no,,,
+bit,Benzisothiazolinone (BIT),Fonctions et auxiliaires,C,,no,,,
+benzoapyrene,Benzo[a]pyrène,Paramètres et exposition,D,,no,,,
+borates,Borates,Préservation,B,,no,,,chap.borates.link; chap.borates.product.link
+bore,Bore et composés,Éléments et composés,C,,no,,,
+carbonate-cuivre,Carbonate de cuivre basique,Éléments et composés,B,,no,,,chap.carbonate-cuivre.bar.link; chap.carbonate-cuivre.link; chap.carbonate-cuivre.product.link
+cca-b,CCA-B — formulation citée,Préservation,C,,no,,,
+chlordane,Chlordane,Préservation,C,,no,,,chap.chlordane.link; chap.chlordane.product.link
+chlorothalonil,Chlorothalonil,Préservation,C,,no,,,chap.chlorothalonil.link; chap.chlorothalonil.product.link
+chlorfenapyr,Chlorphénapyr / chlorfenapyr,Préservation,C,,no,,,chap.chlorfenapyr.link; chap.chlorfenapyr.product.link
+chlorpyrifos,Chlorpyrifos / chlorpyriphos,Préservation,C,relations,no,,,chap.chlorpyrifos.link; chap.chlorpyrifos.product.link
+chrome,Chrome et composés,Éléments et composés,C,,no,,,chap.chrome.link; chap.chrome.product.link
+cires,Cires,Produits et finitions,C,,no,,,
+pu,Colles et résines polyuréthane (PU),Liants et résines,C,,no,,,
+fluores,Composés fluorés cités,Fonctions et auxiliaires,C,,no,,,
+cov,Composés organiques volatils (COV),Paramètres et exposition,C,,no,,,
+organostanniques,Composés organostanniques,Éléments et composés,C,unit_routes,no,,,
+creosotes,Créosotes,Préservation,C,,no,,,chap.creosotes.link; chap.creosotes.product.link
+cuivre,Cuivre et composés,Éléments et composés,C,,no,,,chap.cuivre.bar.link; chap.cuivre.link; chap.cuivre.product.link
+cuivre-granule,Cuivre granulé — désignation de produit,Éléments et composés,C,,no,,,
+cca,Cuivre–chrome–arsenic (CCA),Préservation,C,,no,,,chap.cca.link; chap.cca.product.link
+ccb,Cuivre–chrome–bore (CCB),Préservation,C,sources,yes,,,
+cypermethrine,Cyperméthrine,Préservation,B,,no,,,chap.cypermethrine.link; chap.cypermethrine.product.link
+cyproconazole,Cyproconazole,Préservation,C,sources,yes,,,chap.cyproconazole.link; chap.cyproconazole.product.link
+ceruse,Céruse,Éléments et composés,C,,no,,,
+ddt,DDT,Préservation,C,,no,,,chap.ddt.link; chap.ddt.product.link
+dicofol,Dicofol,Préservation,C,,no,,,
+dieldrine,Dieldrine (HEOD),Préservation,C,,no,,,chap.dieldrine.link; chap.dieldrine.product.link
+diisocyanates,Diisocyanates,Liants et résines,C,,no,,,
+deca-bde,Décabromodiphényléther (decaBDE),Fonctions et auxiliaires,C,unit_routes,no,,,
+endosulfan,Endosulfan,Préservation,C,,no,,,chap.endosulfan.link; chap.endosulfan.product.link
+endrine,Endrine,Préservation,C,,no,,,chap.endrine.link; chap.endrine.product.link
+acryliques,Finitions acryliques,Produits et finitions,C,,no,,,
+alkydes,Finitions glycérophtaliques / alkydes,Produits et finitions,C,,no,,,
+fipronil,Fipronil,Préservation,C,relations,no,,,chap.fipronil.link; chap.fipronil.product.link
+fluoranthene,Fluoranthène,Éléments et composés,D,,no,,,
+formaldehyde,Formaldéhyde,Liants et résines,C,,no,,,
+heptachlore,Heptachlore,Préservation,C,,no,,,chap.heptachlore.link; chap.heptachlore.product.link
+hch,Hexachlorocyclohexane technique (HCH),Préservation,C,,no,,,
+huile-lin,Huile de lin,Produits et finitions,C,,no,,,
+huile-tung,Huile de tung,Produits et finitions,C,,no,,,
+huiles-cires,Huiles et cires,Produits et finitions,C,,no,,,chap.huiles-cires.bar.link; chap.huiles-cires.link; chap.huiles-cires.product.link
+hap,Hydrocarbures aromatiques polycycliques (HAP),Éléments et composés,C,,no,,,chap.hap.link; chap.hap.product.link
+hydrocarbures-totaux,Hydrocarbures totaux — paramètre,Paramètres et exposition,C,,no,,,
+hydrophobants,Hydrophobants,Fonctions et auxiliaires,C,,no,,,chap.hydrophobants.bar.link; chap.hydrophobants.link; chap.hydrophobants.product.link
+hydroxyde-cuivre,Hydroxyde de cuivre,Éléments et composés,C,,no,,,
+ignifugeants,Ignifugeants,Fonctions et auxiliaires,C,,no,,,chap.ignifugeants.bar.link; chap.ignifugeants.link; chap.ignifugeants.product.link
+ipbc,IPBC,Préservation,B,relations,no,,,chap.ipbc.bar.link; chap.ipbc.link; chap.ipbc.product.link
+isothiazolinones,Isothiazolinones,Fonctions et auxiliaires,C,,no,,,
+lindane,Lindane (γ-HCH),Préservation,C,,no,,,chap.lindane.link; chap.lindane.product.link
+malathion,Malathion,Préservation,C,relations,no,,,chap.malathion.link; chap.malathion.product.link
+transversal,"Méthode, marché et textes transversaux",Méthode,C,relations,no,,,
+mit,Méthylisothiazolinone (MIT),Fonctions et auxiliaires,C,,no,,,
+tbtn,Naphténate de tributylétain (TBTN),Préservation,C,,no,,,chap.tbtn.link; chap.tbtn.product.link
+octaborate,Octaborate de disodium tétrahydraté,Préservation,C,,no,,,
+octa-bde,Octabromodiphényléther (octaBDE),Fonctions et auxiliaires,C,,no,,,
+organochlores,Organochlorés,Préservation,C,sources,yes,,,
+cyclodienes,Organochlorés cyclodiènes,Préservation,C,sources,yes,,,
+oxyde-bore,Oxyde de bore / B₂O₃,Éléments et composés,C,,no,,,
+oxyde-cuivre,Oxyde de cuivre,Éléments et composés,C,,no,,,
+tbto,Oxyde de tributylétain (TBTO),Préservation,C,,no,,,
+paraffines,Paraffines,Fonctions et auxiliaires,C,,no,,,
+peintures,"Peintures, lasures et vernis",Produits et finitions,C,,no,,,chap.peintures.bar.link; chap.peintures.link; chap.peintures.product.link
+penflufene,Penflufène,Préservation,B,relations,no,,,chap.penflufene.link; chap.penflufene.product.link
+penta-bde,Pentabromodiphényléther (pentaBDE),Fonctions et auxiliaires,C,,no,,,
+napcp,Pentachlorophénate de sodium (NaPCP),Préservation,C,,no,,,
+pcp,Pentachlorophénol (PCP),Préservation,C,,no,,,chap.pcp.link; chap.pcp.product.link
+permethrine,Perméthrine,Préservation,C,,no,,,chap.permethrine.bar.link; chap.permethrine.link; chap.permethrine.product.link
+pfca,PFCA C9–C14 et substances apparentées,Fonctions et auxiliaires,C,unit_routes,no,,,
+pfoa,"PFOA, sels et composés apparentés",Fonctions et auxiliaires,C,unit_routes,no,,,
+phenanthrene,Phénanthrène,Éléments et composés,D,,no,,,
+phenols,Phénols extractibles par l’eau,Paramètres et exposition,D,relations; sources,yes,,,
+placages,Placages,Produits et finitions,C,,no,,,
+plomb,Plomb et composés cités,Éléments et composés,C,,yes,,,
+pmdi,pMDI,Liants et résines,C,sources,yes,,,
+pvac,Polyacétate de vinyle (PVAc),Liants et résines,C,,no,,,
+pbde,Polybromodiphényléthers (PBDE),Fonctions et auxiliaires,C,,no,,,
+pvc,Polychlorure de vinyle (PVC),Produits et finitions,C,,no,,,
+propiconazole,Propiconazole,Préservation,B,,no,,,chap.propiconazole.bar.link; chap.propiconazole.link; chap.propiconazole.product.link
+pyrene,Pyrène,Éléments et composés,D,,no,,,
+pyrethrinoides,Pyréthrinoïdes,Préservation,C,,no,,,
+intumescents,Revêtements intumescents,Fonctions et auxiliaires,C,,no,,,
+mf,Résines mélamine-formaldéhyde (MF),Liants et résines,C,,no,,,chap.mf.bar.link; chap.mf.link; chap.mf.product.link
+muf,Résines mélamine–urée–formaldéhyde (MUF),Liants et résines,B,,no,,,
+pf,Résines phénol-formaldéhyde (PF),Liants et résines,B,,no,,,
+prf,Résines phénol–résorcinol–formaldéhyde (PRF),Liants et résines,C,,no,,,
+uf,Résines urée-formaldéhyde (UF),Liants et résines,B,,no,,,chap.uf.bar.link; chap.uf.link; chap.uf.product.link
+sels-mineraux,Sels minéraux d’ignifugation,Fonctions et auxiliaires,C,,no,,,
+silicones,Silicones,Fonctions et auxiliaires,C,,no,,,
+siloxanes,Siloxanes,Fonctions et auxiliaires,C,,no,,,
+solvants,Solvants organiques,Fonctions et auxiliaires,C,sources; unit_routes,yes,,,chap.solvants.link; chap.solvants.product.link
+stratifies,Stratifiés et revêtements rapportés,Produits et finitions,C,,no,,,chap.stratifies.bar.link; chap.stratifies.link; chap.stratifies.product.link
+hpl,Stratifiés HPL,Produits et finitions,C,,no,,,
+pfas,Substances per- et polyfluoroalkylées (PFAS),Fonctions et auxiliaires,C,unit_routes,no,,,
+sulfate-cuivre,Sulfate de cuivre,Éléments et composés,C,sources; unit_routes,yes,,,
+acb,Systèmes cuivre–bore ammoniacaux (ACB),Préservation,C,,no,,,
+tensioactifs,Tensioactifs,Fonctions et auxiliaires,C,,no,,,
+tbt,Tributylétain (TBT),Préservation,C,,no,,,
+tebuconazole,Tébuconazole,Préservation,C,,no,,,chap.tebuconazole.bar.link; chap.tebuconazole.link; chap.tebuconazole.product.link
+tetraborate,Tétraborate de disodium,Préservation,C,,no,,,
+tetraborate-penta,Tétraborate de disodium pentahydraté,Préservation,B,,no,,,
+white-spirit,White spirit,Fonctions et auxiliaires,C,,no,,,
+zinc,Zinc et sels cités,Éléments et composés,C,relations,no,,,
+etain,Étain et composés,Éléments et composés,C,,no,,,chap.etain.link; chap.etain.product.link

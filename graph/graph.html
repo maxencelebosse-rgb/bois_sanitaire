@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src data:">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartographie des substances · Bois</title>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="graph.css">
+</head>
+<body>
+
+<div class="bar">
+  <input type="search" id="q" placeholder="Rechercher une substance…" aria-label="Rechercher une substance">
+  <label>Famille <select id="fam"><option value="">Toutes</option></select></label>
+  <label>Mode <select id="mode"><option value="">Tous</option></select></label>
+  <label>Nature <select id="kind"><option value="">Toutes</option><option value="usage">Usage</option><option value="approbation">Approbation</option><option value="dérogation">Dérogation</option><option value="interdiction">Interdiction</option><option value="autre">Autre</option></select></label>
+  <div style="display:flex;gap:6px" role="group" aria-label="Couche temporelle">
+    <button id="bMarket" aria-pressed="true">Marché</button>
+    <button id="bRegulation" aria-pressed="true">Régulation</button>
+    <button id="bSite" aria-pressed="false">Gisement</button>
+  </div>
+  <label>Date de référence <input type="range" id="yr" min="1930" max="2030" value="2026" aria-label="Date de référence"> <strong id="yrv">2026</strong></label>
+  <label><input type="checkbox" id="onlyYr"> Seulement les plages couvrant cette date</label>
+  <div style="display:flex;gap:6px" role="group" aria-label="Vue">
+    <button id="bNet" aria-pressed="true">Réseau</button>
+    <button id="bTl" aria-pressed="false">Chronologie</button>
+  </div>
+  <div class="fams" id="famChips"></div>
+</div>
+<div class="wrap">
+  <div id="stage">
+    <svg id="net" role="img" aria-label="Réseau des substances"></svg>
+    <div id="tl"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <aside id="side" aria-live="polite"></aside>
+</div>
+
+<script src="../vendor/d3.min.js"></script>
+<script src="graph-data.js"></script>
+<script src="graph.js"></script>
+</body>
+</html>
